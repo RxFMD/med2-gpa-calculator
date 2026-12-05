@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b3224">
+  <meta name="description" content="Track your RCSI Medicine Year 2 grades and predict your GPA after upcoming assessments.">
+  <title>RCSI Year 2 GPA Calculator</title>
+  <link rel="icon" type="image/svg+xml" href="assets/calculator.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a href="#predict/knowledge" class="brand" aria-label="Year 2 GPA Calculator home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" focusable="false">
+            <rect x="5" y="2.75" width="14" height="18.5" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+            <rect x="8" y="6" width="8" height="3.5" rx="0.75" fill="currentColor" />
+            <path d="M8.5 13h1m5 0h1m-7 4h1m5 0h1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>GPA Calculator<small>RCSI Medicine</small></span>
+      </a>
+      <button class="quiet-button" type="button" data-action="method">How it works</button>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">MEDICINE YEAR 2 <span aria-hidden="true">·</span> 2026–27</p>
+        <h1>Year 2 GPA Calculator</h1>
+        <p class="intro">Track your three pillars and see how your next exams could change your GPA.</p>
+      </div>
+      <div class="scale-label"><span class="scale-dot"></span> 4.5 GPA scale</div>
+    </div>
+    <section id="dashboard" class="dashboard" aria-label="Overall GPA dashboard"></section>
+    <section class="workspace" aria-label="Calculator">
+      <nav class="mode-tabs" aria-label="Calculation mode" id="modes"></nav>
+      <div id="pillar-nav" class="pillar-nav" role="group" aria-label="Select a pillar"></div>
+      <div id="work"></div>
+    </section>
+    <footer>
+      <span id="save-status">Entries are saved in this browser.</span>
+      <div class="footer-tools">
+        <button type="button" data-action="export">Export backup</button>
+        <button type="button" data-action="import">Import backup</button>
+        <button type="button" data-action="attendance">PPID attendance</button>
+        <button type="button" data-action="reset">Reset</button>
+      </div>
+    </footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="dialog-header"><h2 id="modal-title"></h2><button class="icon-button" type="button" data-action="close" aria-label="Close dialog">×</button></div>
+    <div id="modal-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <input hidden type="file" id="import-file" accept="application/json,.json">
+  <script type="module" src="app.js"></script>
+</body>
+</html>

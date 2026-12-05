@@ -251,7 +251,7 @@ function showMethod() {
   showDialog('How GPA is calculated', `<p><strong>Pillar GPA.</strong> Multiply each assessed grade value by its handbook weight, then divide the sum by the weight of the grades entered.</p>
     <p><strong>Predict GPA.</strong> Your current GPA is multiplied by the weight of the assessments it covers. Each upcoming grade adds its weighted points and its weight.</p>
     <p><strong>Overall GPA.</strong> The three pillar GPAs are added together and divided by three. Knowledge, PPID and Clinical Skills each need at least <strong>2.00</strong>.</p>
-    <p>Assessment weights are from the RCSI 2026–27 Marks &amp; Standards, Year 2 tables 4.1–4.7. Official absence and reassessment adjustments are outside this calculator.</p>
+    <p>Assessment weights are from the Medicine 2026–27 Marks &amp; Standards, Year 2 tables 4.1–4.7. Official absence and reassessment adjustments are outside this calculator.</p>
     <div class="scale-table" aria-label="Grade values">${Object.entries(GRADES).map(([grade, value]) => `<span><strong>${grade}</strong> ${value}</span>`).join('')}</div>`);
 }
 

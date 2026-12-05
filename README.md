@@ -1,6 +1,6 @@
-# RCSI Year 2 GPA Calculator
+# Year 2 GPA Calculator
 
-An unofficial planning tool for RCSI Medicine Year 2 (2026–27). It runs entirely in the browser and is designed to be hosted as a static site on GitHub Pages.
+An unofficial student planning tool for Medicine Year 2 (2026–27). Not affiliated with RCSI. It runs entirely in the browser.
 
 ## Use the calculator
 
@@ -9,7 +9,7 @@ An unofficial planning tool for RCSI Medicine Year 2 (2026–27). It runs entire
 - **Overall GPA** is the arithmetic mean of the three pillar GPAs, using the calculator's specified rule. The dashboard separately checks for a minimum GPA of 2.00 in each pillar.
 - **Export backup** and **Import backup** transfer entries between browsers and between the original and migrated websites. Grades, forecasts and PPID attendance are stored in the browser. The app does not upload those entries or backups.
 
-The assessment weights come from the RCSI 2026–27 Marks & Standards, Year 2 tables 4.1–4.7. The calculator excludes blank grades and uses the supplied A+ through F scale, with a maximum of 4.5. Official absence and reassessment adjustments are handled separately.
+The assessment weights come from the Medicine 2026–27 Marks & Standards, Year 2 tables 4.1–4.7. The calculator excludes blank grades and uses the supplied A+ through F scale, with a maximum of 4.5. Official absence and reassessment adjustments are handled separately.
 
 ## Source files
 

@@ -55,6 +55,7 @@ button:disabled, select:disabled { cursor: default; opacity: .6; }
 .eyebrow span { margin-inline: 5px; }
 h1 { margin-top: 6px; font-size: clamp(2.05rem, 5vw, 3.55rem); line-height: 1.1; font-weight: 700; letter-spacing: -.045em; }
 .intro { margin-top: 10px; color: var(--muted-on-dark); }
+.site-notice { margin-top: 8px; color: var(--muted-on-dark); font-size: .875rem; }
 .scale-label { display: flex; align-items: center; gap: 8px; padding: 7px 12px; color: var(--on-dark); background: var(--palm); border: 1px solid var(--dark-line); border-radius: 100px; font-size: .875rem; font-weight: 660; white-space: nowrap; }
 .scale-dot { width: 7px; height: 7px; background: var(--gold); border-radius: 50%; }
 .dashboard { display: grid; grid-template-columns: 1.14fr repeat(3, 1fr); gap: 1px; border: 1px solid var(--line); background: var(--line); border-radius: 18px; overflow: hidden; }
